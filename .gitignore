@@ -36,3 +36,6 @@ next-env.d.ts
 /.wrangler/
 /outputs/
 /work/
+
+# Original-Cover im Projektordner; die Website verwendet Kopien unter public/assets.
+/Cover_Kachel/
