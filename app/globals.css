@@ -54,6 +54,8 @@ h3 { font-weight: 780; line-height: 1.2; letter-spacing: -0.012em; }
 .offer-image-wrap { position: relative; aspect-ratio: 4 / 3; background: var(--cream-light); overflow: hidden; }
 .offer-image-wrap picture { display: block; width: 100%; height: 100%; }
 .offer-image-wrap img { width: 100%; height: 100%; object-fit: cover; }
+.offer-card-portrait-only .offer-image-wrap { background: #60945f; }
+.offer-card-portrait-only .offer-image-wrap img { object-fit: contain; }
 .badge { position: absolute; right: 12px; bottom: 12px; padding: 5px 10px; border-radius: 99px; background: rgba(255,255,255,0.94); border: 1px solid rgba(0,0,0,0.1); font-size: 0.8rem; font-weight: 800; }
 .offer-content { display: flex; flex: 1; flex-direction: column; padding: 20px; }
 .offer-content h3 { margin-bottom: 8px; font-size: 1.35rem; }
@@ -109,6 +111,8 @@ footer { background: var(--cream-light); border-top: 1px solid var(--line); }
 .catalog-card-workshop .catalog-image { aspect-ratio: 2 / 3; align-self: start; }
 .catalog-image picture { display: block; width: 100%; height: 100%; }
 .catalog-image img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
+.catalog-card-portrait-only .catalog-image { background: #60945f; }
+.catalog-card-portrait-only .catalog-image img { object-fit: contain; }
 .catalog-content { display: flex; flex: 1; flex-direction: column; align-items: flex-start; padding: 20px; }
 .catalog-content h3 { margin-bottom: 8px; font-size: 1.3rem; }
 .catalog-content p { margin-bottom: 10px; color: var(--muted); }
@@ -161,6 +165,7 @@ footer { background: var(--cream-light); border-top: 1px solid var(--line); }
   .offer-content > p:not(.status) { margin-bottom: 14px; }
   .offer-image-wrap { aspect-ratio: 2 / 3; min-height: 0; align-self: start; }
   .offer-image-wrap img { object-fit: cover; padding: 0; }
+  .offer-card-portrait-only .offer-image-wrap img { object-fit: cover; }
   .offer-image-wrap .badge { right: 6px; bottom: 6px; max-width: calc(100% - 12px); padding: 4px 6px; font-size: 0.7rem; line-height: 1.15; text-align: center; }
   .category-grid { grid-template-columns: 1fr; }
   .category-card { grid-template-columns: 42% 1fr; }
@@ -186,6 +191,7 @@ footer { background: var(--cream-light); border-top: 1px solid var(--line); }
   .catalog-image img { object-fit: contain; padding: 8px; }
   .catalog-card-portrait .catalog-image { aspect-ratio: 2 / 3; min-height: 0; align-self: start; }
   .catalog-card-portrait .catalog-image img { object-fit: cover; padding: 0; }
+  .catalog-card-portrait-only .catalog-image img { object-fit: cover; }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -28,7 +28,7 @@ export default function Home() {
           <h2 id="aktuelles-title">Aktuelles</h2>
           <div className="offer-grid">
             {featuredProducts.map((offer) => (
-              <article className="offer-card" key={offer.title}>
+              <article className={`offer-card${offer.portraitOnly ? ' offer-card-portrait-only' : ''}`} key={offer.title}>
                 <div className="offer-image-wrap">
                   <picture>
                     {offer.mobileImage && <source media="(max-width: 560px)" srcSet={offer.mobileImage} />}
@@ -40,7 +40,7 @@ export default function Home() {
                   <h3>{offer.title}</h3>
                   <p>{offer.description}</p>
                   {offer.level && <p className="offer-level">{offer.level}</p>}
-                  {offer.shopUrl ? <a className="text-link" href={offer.shopUrl} target="_blank" rel="noreferrer">{productActionLabel[offer.category]} <span aria-hidden="true">→</span></a> : <p className="status">{offer.status === 'Demnächst' ? 'Bald verfügbar' : offer.status}</p>}
+                  {offer.shopUrl ? <a className="text-link" href={offer.shopUrl} target="_blank" rel="noreferrer">{productActionLabel[offer.category]} <span aria-hidden="true">→</span></a> : <p className="status">Mehr Informationen folgen</p>}
                 </div>
               </article>
             ))}
